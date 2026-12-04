@@ -8,4 +8,6 @@ If the requested deliverable is an experiment package for another machine, follo
 
 From an external project, use its current directory. In this checkout, give each new study that needs files its own unused directory under `studies/`. Keep later tasks for the same study in its existing directory. If a request to continue could refer to several studies, list the matching directories and ask which one before writing or running anything.
 
+Use this checkout's `tmp/` for user briefs and temporary reference material. When working on several studies, keep each study's temporary files in `tmp/<study-name>/`. Keep the study's lasting decisions and deliverables in its study directory.
+
 Run experiments and save outputs in the selected study directory. Treat other studies as read-only. Parallel tasks can share inputs but must write to separate files; one owner merges changes to the manuscript and handoff. Before delivering a manuscript, check it against the evidence yourself. Give the user the path to the manuscript and report any claims that still lack support.

@@ -1,0 +1,3 @@
+# Local briefs and temporary reference material stay out of Git.
+*
+!/.gitignore
